@@ -1,0 +1,102 @@
+[
+  {
+    "id": "1",
+    "name": "My Melody 经典毛绒玩具",
+    "shortTitle": "经典毛绒玩具",
+    "category": "toys",
+    "categoryLabel": "玩偶",
+    "price": 39,
+    "image": "/images/11.png",
+    "gallery": ["/images/11.png"],
+    "description": "柔软亲肤的经典毛绒玩偶，还原 My Melody 招牌红帽与可爱表情，适合收藏与陪伴。",
+    "specs": [{ "label": "默认", "price": 39 }]
+  },
+  {
+    "id": "2",
+    "name": "My Melody 时尚背包",
+    "shortTitle": "时尚背包",
+    "category": "accessories",
+    "categoryLabel": "配饰",
+    "price": 199,
+    "image": "/images/49.jpg",
+    "gallery": ["/images/49.jpg"],
+    "description": "大容量双肩包，粉色主题印花与实用隔层，通勤与出游皆宜。",
+    "specs": [{ "label": "默认", "price": 199 }]
+  },
+  {
+    "id": "3",
+    "name": "My Melody 文具套装",
+    "shortTitle": "文具套装",
+    "category": "stationery",
+    "categoryLabel": "文具",
+    "price": 89,
+    "image": "/images/53.jpg",
+    "gallery": ["/images/53.jpg"],
+    "description": "内含笔记本、贴纸与书写工具，书桌上的治愈小物集合。",
+    "specs": [{ "label": "默认", "price": 89 }]
+  },
+  {
+    "id": "4",
+    "name": "My Melody 陶瓷马克杯",
+    "shortTitle": "陶瓷马克杯",
+    "category": "home",
+    "categoryLabel": "家居",
+    "price": 69,
+    "image": "/images/64.jpg",
+    "gallery": ["/images/64.jpg"],
+    "description": "高温陶瓷杯身，可爱图案久用不掉色，让每一口饮品更温暖。",
+    "specs": [{ "label": "默认", "price": 69 }]
+  },
+  {
+    "id": "5",
+    "name": "My Melody 舒适抱枕",
+    "shortTitle": "舒适抱枕",
+    "category": "home",
+    "categoryLabel": "家居",
+    "price": 159,
+    "image": "/images/67.jpg",
+    "gallery": ["/images/67.jpg"],
+    "description": "饱满填充与亲肤面料，沙发与床头的最佳伴侣。",
+    "specs": [{ "label": "默认", "price": 159 }]
+  },
+  {
+    "id": "6",
+    "name": "My Melody 可爱手机壳",
+    "shortTitle": "可爱手机壳",
+    "category": "accessories",
+    "categoryLabel": "配饰",
+    "price": 39,
+    "image": "/images/60.jpg",
+    "gallery": ["/images/60.jpg"],
+    "description": "轻装防摔设计，开孔精准，把 My Melody 带在身边。",
+    "specs": [{ "label": "默认", "price": 39 }]
+  },
+  {
+    "id": "7",
+    "name": "My Melody 温暖连帽衫",
+    "shortTitle": "温暖连帽衫",
+    "category": "clothing",
+    "categoryLabel": "服饰",
+    "price": 159,
+    "image": "/images/71.jpg",
+    "gallery": ["/images/71.jpg"],
+    "description": "纯棉混纺面料，连帽设计与主题刺绣，秋冬保暖又不失风格。",
+    "specs": [
+      { "label": "S", "price": 159 },
+      { "label": "M", "price": 159 },
+      { "label": "L", "price": 169 }
+    ]
+  },
+  {
+    "id": "8",
+    "name": "My Melody 可爱台灯",
+    "shortTitle": "可爱台灯",
+    "category": "home",
+    "categoryLabel": "家居",
+    "price": 299,
+    "image": "/images/78.jpg",
+    "gallery": ["/images/78.jpg"],
+    "description": "柔和护眼光线，造型灯座点亮卧室与工作角落。",
+    "specs": [{ "label": "默认", "price": 299 }]
+  }
+]

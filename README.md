@@ -5,7 +5,7 @@ MeloVogue（My Melody 主题品牌站 & 轻量电商 Demo）
 
 > 说明：本项目为学习与作品集展示用途，登录/下单均为本地模拟；图片/角色素材归原版权方所有，请勿用于商业用途。
 
-## 在线预览：melovoguevue.vercel.app
+- **Vercel**：[melovoguevue.vercel.app](https://melovoguevue.vercel.app)
 
 ## 功能一览
 
